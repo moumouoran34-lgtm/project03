@@ -1,0 +1,59 @@
+body { background: #f6f8fa; font-family: 'Montserrat', Arial, sans-serif; }
+html, body { height: 100%; width: 100%; }
+.navbar { background: #232f3e; box-shadow: 0 2px 8px rgba(0,0,0,0.07); }
+.navbar-brand { font-weight: 700; color: #ff6f00 !important; letter-spacing: 1px; font-size: 1.6rem; }
+.nav-link { color: #fff !important; font-weight: 500; font-size: 1.1rem; }
+.nav-link.active, .nav-link:focus, .nav-link:hover { color: #ff6f00 !important; }
+.card { border-radius: 18px; box-shadow: 0 8px 32px rgba(35,47,62,0.12); }
+.card-header { background: linear-gradient(120deg, #232f3e 60%, #ff6f00 100%); color: #fff; font-size: 1.3rem; font-weight: 700; text-align: center; border-radius: 18px 18px 0 0; }
+.btn-complaint { background: #ff6f00; color: #fff; font-weight: 600; border: none; border-radius: 8px; font-size: 1.1rem; box-shadow: 0 2px 8px rgba(255,111,0,0.12); transition: background 0.3s; }
+.btn-complaint:hover { background: #232f3e; color: #ff6f00; }
+.footer { background: #232f3e; color: #fff; text-align: center; padding: 22px 0 10px 0; font-size: 1rem; margin-top: 60px; }
+.table thead tr { background: #ff6f00; color: #fff; }
+.container, .row, .col-12, .col-md-4, .col-md-8 { box-sizing: border-box; }
+.login-section, .register-section, .dashboard-section, .reclamation-section, .mesrec-section, .admin-section { min-height: 80vh; display: flex; align-items: center; justify-content: center; }
+.hero-section {
+            background: linear-gradient(120deg, #232f3e 60%, #ff6f00 100%);
+            color: #fff;
+            padding: 80px 0 60px 0;
+            text-align: center;
+            border-radius: 0 0 40px 40px;
+            box-shadow: 0 8px 32px rgba(35,47,62,0.12);
+        }
+        .hero-title {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 18px;
+            letter-spacing: 1px;
+        }
+        .hero-sub {
+            font-size: 1.3rem;
+            color: #ffe0b2;
+            margin-bottom: 32px;
+        }
+        .btn-complaint {
+            background: #ff6f00;
+            color: #fff;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            padding: 14px 40px;
+            box-shadow: 0 2px 8px rgba(255,111,0,0.12);
+            transition: background 0.3s;
+        }
+        .btn-complaint:hover {
+            background: #232f3e;
+            color: #ff6f00;
+        }
+        .footer {
+            background: #232f3e;
+            color: #fff;
+            text-align: center;
+            padding: 22px 0 10px 0;
+            font-size: 1rem;
+            margin-top: 60px;
+        }
+        .container, .row, .col-12, .col-md-4, .col-md-8 {
+            box-sizing: border-box;
+        }
